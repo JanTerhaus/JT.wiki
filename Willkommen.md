@@ -7,3 +7,9 @@ Voraussetzungen: du bist unter 30 und du spritzt ordentliche Ladungen (also bitt
 
 Interessiert? Schreib mich an: mailto:janterhaus@proton.me
 
+
+# 
+***
+
+> _Ich verwende dein Sperma ausschließlich zu privaten Genusszwecken_
+
