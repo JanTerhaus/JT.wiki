@@ -11,5 +11,5 @@ Interessiert? Schreib mich an: mailto:janterhaus@proton.me
 # 
 ***
 
-> _Ich verwende dein Sperma ausschließlich zu privaten Genusszwecken_
+> _Ich verwende dein Sperma ausschließlich zum privaten Genuss_
 
