@@ -5,7 +5,9 @@ Spaß haben und dafür Geld bekommen:
 
 Voraussetzungen: du bist unter 30 und du spritzt ordentliche Ladungen (also bitte vorher egden)
 
-Interessiert? Schreib mich an: mailto:janterhaus@proton.me (Betreff: *Taschengeld*)
+Interessiert? Schreib mich an (Betreff: *Taschengeld*): mailto:janterhaus@proton.me 
+
+
 
 
 # 
